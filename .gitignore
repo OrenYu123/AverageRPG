@@ -1,0 +1,14 @@
+# Godot generated files
+.godot/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Exported builds
+build/
+exports/

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c7bnha5b6fnfb"]
+
+[ext_resource type="Script" uid="uid://cxvvjygbbcb7m" path="res://scripts/tiles/tile.gd" id="1_dbxmt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lpyr5"]
+albedo_color = Color(0.16078432, 0.5764706, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_h3aqd"]
+material = SubResource("StandardMaterial3D_lpyr5")
+height = 0.1
+radial_segments = 6
+rings = 1
+
+[node name="Tile" type="StaticBody3D" unique_id=962260610]
+script = ExtResource("1_dbxmt")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1798521807]
+mesh = SubResource("CylinderMesh_h3aqd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1027052414]

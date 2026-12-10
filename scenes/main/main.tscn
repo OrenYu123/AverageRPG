@@ -1,21 +1,15 @@
 [gd_scene format=3 uid="uid://bo7temov2yctt"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7sncx"]
-albedo_color = Color(0.67806953, 0.9793522, 0.4769867, 1)
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_0xbub"]
-material = SubResource("StandardMaterial3D_7sncx")
-size = Vector2(20, 20)
+[ext_resource type="PackedScene" uid="uid://sft8ul84hiqj" path="res://scenes/board/Board.tscn" id="1_hyk8p"]
 
 [node name="Main" type="Node3D" unique_id=1218863693]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.344478, 0)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2144159857]
-transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 5, 10)
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.9999999, 0, -0.9999999, -4.3711385e-08, 0, 5, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1295455813]
 transform = Transform3D(0.8660254, 0.35355338, -0.35355338, 0, 0.70710677, 0.70710677, 0.5, -0.6123724, 0.6123724, 0, 0, 0)
 shadow_enabled = true
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1890276868]
-mesh = SubResource("PlaneMesh_0xbub")
+[node name="Board" parent="." unique_id=627442256 instance=ExtResource("1_hyk8p")]
